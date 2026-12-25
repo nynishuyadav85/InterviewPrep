@@ -1,7 +1,11 @@
 // import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import './App.css'
-import BillCounterSystem from './components/BillCounterSystem/BillCounterSystem'
-import KanbanBoard from './components/KanBanBoard/KanbanBoard'
+// import Home from './components/contextApi/Home'
+// import ThemeProvider from './components/contextApi/ThemeProvider'
+import Kanban from './components/kanban/Kanban'
+// import BillCounterSystem from './components/BillCounterSystem/BillCounterSystem'
+// import DragAndDrop from './components/DragDrop/DragAndDrop'
+// import KanbanBoard from './components/KanBanBoard/KanbanBoard'
 // import Effect from './Concepts/useEffect'
 // import AgeCalc from './components/AgeCalculator/AgeCalc'
 // import TodoList from './components/TodoListII/TodoList'
@@ -53,7 +57,12 @@ function App() {
       {/* <TodoList /> */}
       {/* <BillCounterSystem /> */}
       {/* <Effect /> */}
-      <KanbanBoard />
+      {/* <KanbanBoard /> */}
+      {/* <DragAndDrop /> */}
+      {/* <ThemeProvider>
+        <Home />
+      </ThemeProvider> */}
+      <Kanban />
     </>
   )
 }
