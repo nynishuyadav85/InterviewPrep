@@ -1,6 +1,7 @@
 // import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import './App.css'
-import Paginated from './components/PaginatedArticarBookmarkViewer/Paginated'
+import PriceRange from './components/PriceRangeSlider/PriceRange'
+// import Paginated from './components/PaginatedArticarBookmarkViewer/Paginated'
 // import DragDropII from './components/DragDropII/DragDropII'
 // import Image from './components/ImageCarousel/Image'
 // import Home from './components/contextApi/Home'
@@ -68,7 +69,8 @@ function App() {
       {/* <Kanban /> */}
       {/* <DragDropII /> */}
       {/* <Image /> */}
-      <Paginated />
+      {/* <Paginated /> */}
+      <PriceRange />
     </>
   )
 }
