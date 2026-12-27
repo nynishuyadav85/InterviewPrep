@@ -1,7 +1,8 @@
 // import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import './App.css'
+import Paginated from './components/PaginatedArticarBookmarkViewer/Paginated'
 // import DragDropII from './components/DragDropII/DragDropII'
-import Image from './components/ImageCarousel/Image'
+// import Image from './components/ImageCarousel/Image'
 // import Home from './components/contextApi/Home'
 // import ThemeProvider from './components/contextApi/ThemeProvider'
 // import Kanban from './components/kanban/Kanban'
@@ -66,7 +67,8 @@ function App() {
       </ThemeProvider> */}
       {/* <Kanban /> */}
       {/* <DragDropII /> */}
-      <Image />
+      {/* <Image /> */}
+      <Paginated />
     </>
   )
 }
