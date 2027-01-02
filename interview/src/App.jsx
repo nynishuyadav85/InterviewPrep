@@ -1,7 +1,8 @@
 // import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import './App.css'
 // import PriceRange from './components/PriceRangeSlider/PriceRange'
-import TransferList from './components/TransferList/TransferList'
+// import TransferList from './components/TransferList/TransferList'
+import StarRating from './components/StarRating/StarRating'
 // import Paginated from './components/PaginatedArticarBookmarkViewer/Paginated'
 // import DragDropII from './components/DragDropII/DragDropII'
 // import Image from './components/ImageCarousel/Image'
@@ -72,7 +73,8 @@ function App() {
       {/* <Image /> */}
       {/* <Paginated /> */}
       {/* <PriceRange /> */}
-      <TransferList />
+      {/* <TransferList /> */}
+      <StarRating />
     </>
   )
 }
